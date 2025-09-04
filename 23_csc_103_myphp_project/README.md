@@ -1,5 +1,5 @@
-# IFARA LEO VINCENT 
-# 23/CSC/126
+# ESUKU DOREEN PATRICK
+# 23/CSC/103
 # CSC 282
 # Registration system
 
@@ -11,13 +11,13 @@
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd leo_system
+   cd doreen_system
    ```
 
 2. **Create a MySQL database**:
-   Create a database named `leo-system` and a table named `leo_records` with the following structure:
+   Create a database named `doreen_system` and a table named `doreen_records` with the following structure:
    ```sql
-   CREATE TABLE leo_records (
+   CREATE TABLE doreen_records (
        id INT AUTO_INCREMENT PRIMARY KEY,
        full_name VARCHAR(100) NOT NULL,
        email VARCHAR(100) NOT NULL,
